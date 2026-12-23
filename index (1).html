@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estresse & Saúde Emocional</title>
+<meta name="claude:search" content="Site em português sobre estresse e saúde emocional: causas, sintomas, fases do estresse segundo Lipp, burnout, ansiedade, práticas de baixo custo, espaço motivacional, literatura brasileira e internacional e assistente de dúvidas.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a1b33;color:#fff;line-height:1.7;font-size:17px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:#0a1b33;border-bottom:1px solid #1f3558;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;padding:12px 20px;max-width:1100px;margin:auto}
+.brand h1{font-size:1.1rem;margin:0;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px 12px;max-width:1100px;margin:auto}
+nav button{background:transparent;color:#fff;border:1px solid #2c4a7a;border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+nav button.active,nav button:hover{background:#d4af37;color:#0a1b33;border-color:#d4af37;font-weight:600}
+main{max-width:1000px;margin:auto;padding:26px 20px 60px}
+section.tab{display:none}
+section.tab.show{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+h2{color:#d4af37;font-size:1.6rem;margin:0 0 10px}
+h3{color:#fff;font-size:1.15rem;margin:0 0 8px}
+h4{color:#d4af37;margin:18px 0 6px;font-size:1rem}
+p{margin:0 0 14px}
+.card{background:#10264a;border:1px solid #1f3558;border-radius:14px;padding:22px;margin-bottom:18px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.btn{display:inline-block;background:#d4af37;color:#0a1b33;border:none;border-radius:10px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+a{color:#d4af37}
+ul,ol{padding-left:22px;margin:0 0 10px}
+li{margin-bottom:8px}
+sup{color:#d4af37;font-size:.75em}
+.alert{border-left:4px solid #d4af37;background:#13305c;padding:14px 18px;border-radius:8px;margin:18px 0;font-size:.95rem}
+.hero{text-align:center;padding:8px 0 18px}
+.hero h2{font-size:2rem}
+.muted{color:#b8c7de;font-size:.92rem}
+.fig{width:100%;height:auto;display:block;margin:6px 0 12px;background:#0d2141;border-radius:12px;padding:8px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;background:#0d2141;border-radius:10px;padding:12px 14px 12px 56px;position:relative;margin-bottom:10px}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:10px;background:#d4af37;color:#0a1b33;width:28px;height:28px;border-radius:50%;text-align:center;line-height:28px;font-weight:700}
+.chat{display:flex;flex-direction:column;gap:12px;min-height:260px;max-height:460px;overflow-y:auto;padding:14px;background:#0d2141;border-radius:12px;border:1px solid #1f3558}
+.msg{padding:12px 16px;border-radius:12px;max-width:85%;white-space:pre-wrap}
+.msg.ai{background:#16345f;align-self:flex-start}
+.msg.user{background:#d4af37;color:#0a1b33;align-self:flex-end}
+.row{display:flex;gap:10px;margin-top:12px}
+.row input{flex:1;padding:12px;border-radius:10px;border:1px solid #2c4a7a;background:#0d2141;color:#fff;font:inherit}
+footer{text-align:center;color:#b8c7de;font-size:.85rem;padding:24px 20px;border-top:1px solid #1f3558}
+@media (max-width:600px){.row{flex-direction:column}.hero h2{font-size:1.5rem}.msg{max-width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="logo.png" alt="Logotipo Estresse &amp; Saúde Emocional" width="48" height="48" style="border-radius:8px">
+    <h1>Estresse & Saúde Emocional</h1>
+  </div>
+  <nav id="tabs">
+    <button class="active" data-tab="inicio">Início</button>
+    <button data-tab="entenda">Entenda o estresse</button>
+    <button data-tab="causas">Causas</button>
+    <button data-tab="sintomas">Sintomas e problemas</button>
+    <button data-tab="guia">Guia prático</button>
+    <button data-tab="motivacional">Espaço motivacional</button>
+    <button data-tab="literatura">Literatura</button>
+    <button data-tab="assistente">Tirar dúvidas</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- INÍCIO -->
+<section class="tab show" id="inicio">
+  <div class="hero">
+    <h2>Entender o estresse é o primeiro passo para cuidar da mente e do corpo</h2>
+    <p class="muted">Informação acessível, baseada em pesquisas brasileiras e internacionais, para você reconhecer sinais, entender causas e encontrar caminhos possíveis.</p>
+  </div>
+  <svg class="fig" viewBox="0 0 800 220" role="img" aria-label="Ilustração: o estresse equilibrado sustenta a saúde; o excesso a desgasta">
+    <rect x="0" y="0" width="800" height="220" fill="#0d2141"/>
+    <line x1="80" y1="150" x2="720" y2="150" stroke="#2c4a7a" stroke-width="3"/>
+    <circle cx="200" cy="110" r="46" fill="none" stroke="#d4af37" stroke-width="3"/>
+    <text x="200" y="116" text-anchor="middle" fill="#fff" font-size="16">Desafio</text>
+    <path d="M300 110 L500 110" stroke="#d4af37" stroke-width="3" stroke-dasharray="8 6"/>
+    <text x="400" y="96" text-anchor="middle" fill="#b8c7de" font-size="14">resposta do corpo</text>
+    <circle cx="600" cy="110" r="46" fill="#d4af37"/>
+    <text x="600" y="116" text-anchor="middle" fill="#0a1b33" font-size="16">Recuperação</text>
+    <text x="400" y="190" text-anchor="middle" fill="#fff" font-size="15">Desafio, resposta e recuperação: o ciclo saudável do estresse</text>
+  </svg>
+  <div class="grid">
+    <div class="card"><h3>O que é estresse?</h3><p>Uma reação natural do organismo diante de uma demanda. Em doses curtas, ajuda a agir, a atenção e o desempenho. O problema começa quando a demanda não termina e a recuperação não acontece.<sup>[1][2]</sup></p></div>
+    <div class="card"><h3>Por que importa?</h3><p>A Organização Mundial da Saúde informou que, no primeiro ano da pandemia, a prevalência de ansiedade e depressão aumentou mais de 25% no mundo.<sup>[3]</sup> Os dados apontam que quase um bilhão de pessoas vivia com algum transtorno mental antes disso.<sup>[4]</sup></p></div>
+    <div class="card"><h3>Como usar este site</h3><p>Leia as abas em ordem ou vá direto ao que precisa. O "Guia prático" traz medidas de baixo custo que podem começar hoje. A aba "Tirar dúvidas" responde com calma.</p></div>
+  </div>
+  <div class="alert">Este conteúdo é informativo e não substitui avaliação, diagnóstico ou tratamento. Se o sofrimento for intenso ou persistente, procure um psicólogo ou médico. Gratuitamente, o SUS oferece atendimento nas UBS e nos CAPS. Para apoio emocional imediato, ligue <strong>188 (CVV, 24 horas)</strong>. Em emergências, ligue <strong>192 (SAMU)</strong>.</div>
+</section>
+
+<!-- ENTENDA -->
+<section class="tab" id="entenda">
+  <h2>Entenda o estresse</h2>
+  <p>O estresse é uma resposta de adaptação. Hans Selye, em 1936, descreveu a "síndrome geral de adaptação": o organismo reage a agentes agressores em uma sequência previsível.<sup>[1]</sup> No Brasil, Marilda Lipp ampliou esse modelo e o desenvolveu para a realidade brasileira, com o Inventário de Sintomas de Stress para Adultos (ISSL).<sup>[5]</sup></p>
+
+  <h3>Como o corpo responde</h3>
+  <p>Quando percebemos uma ameaça, o hipotálamo ativa o eixo hipotálamo-hipófise-adrenal e o sistema nervoso simpático. Liberam-se cortisol e adrenalina, o coração acelera, a respiração aumenta e os músculos se preparam para agir. Essa resposta é útil quando dura pouco.<sup>[2][6]</sup></p>
+
+  <svg class="fig" viewBox="0 0 800 260" role="img" aria-label="Gráfico das fases do estresse segundo Lipp: alerta, resistência, quase-exaustão e exaustão">
+    <rect width="800" height="260" fill="#0d2141"/>
+    <line x1="60" y1="210" x2="760" y2="210" stroke="#b8c7de"/>
+    <line x1="60" y1="210" x2="60" y2="30" stroke="#b8c7de"/>
+    <polyline points="60,200 200,120 340,110 480,70 620,110 760,190" fill="none" stroke="#d4af37" stroke-width="4"/>
+    <text x="130" y="240" fill="#fff" font-size="14" text-anchor="middle">Alerta</text>
+    <text x="270" y="240" fill="#fff" font-size="14" text-anchor="middle">Resistência</text>
+    <text x="410" y="240" fill="#fff" font-size="14" text-anchor="middle">Quase-exaustão</text>
+    <text x="550" y="240" fill="#fff" font-size="14" text-anchor="middle">Exaustão</text>
+    <text x="20" y="40" fill="#b8c7de" font-size="12">intensidade</text>
+    <text x="400" y="20" fill="#b8c7de" font-size="13" text-anchor="middle">Fases descritas pelo modelo quadrifásico (Lipp)</text>
+  </svg>
+  <div class="card">
+    <ul>
+      <li><strong>Alerta:</strong> reconhecimento do agente estressor. Há aumento de energia e atenção.</li>
+      <li><strong>Resistência:</strong> o organismo tenta se adaptar e reparar o desgaste. Pode haver sensação de cansaço, mesmo sem sintomas evidentes.</li>
+      <li><strong>Quase-exaustão:</strong> fase de transição, em que surgem sintomas físicos e psicológicos mais claros. Lipp considera essa etapa decisiva para a prevenção.<sup>[5][7]</sup></li>
+      <li><strong>Exaustão:</strong> a capacidade de resistir se esgota. Aumentam os riscos de doenças físicas e de transtornos psíquicos.</li>
+    </ul>
+  </div>
+
+  <h3>Estresse bom e estresse ruim</h3>
+  <p>O estresse não é inimigo. Ele prepara o corpo para uma apresentação, um exame ou um esporte. O que muda é a duração e a recuperação. A teoria cognitiva de Lazarus e Folkman mostra que a intensidade depende da avaliação que fazemos do desafio e dos recursos que acreditamos ter para enfrentá-lo.<sup>[8]</sup></p>
+  <div class="grid">
+    <div class="card"><h3>Estresse agudo</h3><p>Curto, ligado a uma situação concreta. Termina quando o problema é resolvido. Costuma ser adaptativo.</p></div>
+    <div class="card"><h3>Estresse crônico</h3><p>Persistente, com demandas que se acumulam. O desgaste se instala e, sem recuperação, tende a afetar corpo e mente.<sup>[6]</sup></p></div>
+  </div>
+</section>
+
+<!-- CAUSAS -->
+<section class="tab" id="causas">
+  <h2>Possíveis causas</h2>
+  <p>Raramente há uma causa única. O estresse crônico costuma surgir da combinação de fatores externos, de características pessoais e da falta de recuperação. A OMS aponta os determinantes sociais e econômicos, como desigualdade, violência, insegurança e crises, como ameaças estruturais à saúde mental.<sup>[3][9]</sup></p>
+
+  <svg class="fig" viewBox="0 0 800 300" role="img" aria-label="Diagrama de causas: fatores externos, pessoais e de recuperação convergem para o estresse crônico">
+    <rect width="800" height="300" fill="#0d2141"/>
+    <rect x="40" y="40" width="200" height="60" rx="10" fill="#16345f" stroke="#d4af37"/>
+    <text x="140" y="75" text-anchor="middle" fill="#fff" font-size="14">Demandas externas</text>
+    <rect x="40" y="120" width="200" height="60" rx="10" fill="#16345f" stroke="#d4af37"/>
+    <text x="140" y="155" text-anchor="middle" fill="#fff" font-size="14">Fatores pessoais</text>
+    <rect x="40" y="200" width="200" height="60" rx="10" fill="#16345f" stroke="#d4af37"/>
+    <text x="140" y="235" text-anchor="middle" fill="#fff" font-size="14">Falta de recuperação</text>
+    <path d="M240 70 L400 150 M240 150 L400 150 M240 230 L400 150" stroke="#d4af37" stroke-width="2.5" fill="none"/>
+    <circle cx="520" cy="150" r="70" fill="#d4af37"/>
+    <text x="520" y="146" text-anchor="middle" fill="#0a1b33" font-size="15" font-weight="700">Estresse</text>
+    <text x="520" y="166" text-anchor="middle" fill="#0a1b33" font-size="15" font-weight="700">crônico</text>
+    <path d="M590 150 L700 150" stroke="#fff" stroke-width="2.5"/>
+    <text x="745" y="155" text-anchor="middle" fill="#fff" font-size="14">Sintomas</text>
+  </svg>
+
+  <div class="grid">
+    <div class="card">
+      <h3>1. Demandas externas</h3>
+      <ul>
+        <li>Sobrecarga de trabalho, metas, cobranças e falta de autonomia.</li>
+        <li>Problemas financeiros, moradia instável e insegurança alimentar.</li>
+        <li>Violência, trânsito, instabilidade econômica e política.</li>
+        <li>Conflitos familiares, luto e perdas.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>2. Fatores pessoais</h3>
+      <ul>
+        <li>Histórico de adversidades na infância, que pode aumentar a sensibilidade ao estresse.</li>
+        <li>Perfeccionismo, autocrítica intensa e dificuldade em pedir ajuda.</li>
+        <li>Predisposição genética e condições de saúde preexistentes.<sup>[6]</sup></li>
+        <li>Tendência à ruminação, isto é, a repetir mentalmente preocupações.<sup>[10]</sup></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>3. Falta de recuperação</h3>
+      <ul>
+        <li>Sono insuficiente ou irregular.</li>
+        <li>Ausência de lazer, pausas e contato social.</li>
+        <li>Sedentarismo e alimentação desregulada.</li>
+        <li>Uso intenso de telas à noite, cafeína e álcool como "remédios".<sup>[11]</sup></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>4. Ambiente e relações</h3>
+      <ul>
+        <li>Relações tóxicas, ambientes de crítica constante e isolamento social.</li>
+        <li>Falta de um adulto de referência ou de apoio na comunidade.</li>
+        <li>Pouca oportunidade de expressar emoções e de ser ouvido.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>O papel da sobrecarga alostática</h3>
+    <p>Bruce McEwen descreveu a <em>carga alostática</em>: o desgaste acumulado quando o organismo precisa se adaptar repetidamente, sem tempo para voltar ao equilíbrio. Esse desgaste aumenta a vulnerabilidade a doenças cardiovasculares, metabólicas e imunológicas, além de transtornos do humor.<sup>[12][13]</sup></p>
+  </div>
+</section>
+
+<!-- SINTOMAS -->
+<section class="tab" id="sintomas">
+  <h2>Identificação de problemas</h2>
+  <p>Os sintomas do estresse aparecem em três áreas: corpo, mente e comportamento. Reconhecer esse padrão ajuda a agir antes que o quadro se agrave.</p>
+
+  <div class="grid">
+    <div class="card"><h3>Sintomas físicos</h3><ul>
+      <li>Tensão muscular, dor nas costas, pescoço e ombros.</li>
+      <li>Cansaço constante e sono não reparador.</li>
+      <li>Dores de cabeça, problemas digestivos, taquicardia.</li>
+      <li>Resfriados e infecções frequentes.<sup>[14]</sup></li>
+    </ul></div>
+    <div class="card"><h3>Sintomas psicológicos</h3><ul>
+      <li>Irritabilidade, impaciência e hipervigilância.</li>
+      <li>Dificuldade de concentração e de memória.</li>
+      <li>Preocupação excessiva, ruminação e medo do futuro.</li>
+      <li>Desânimo, tristeza e perda de prazer.</li>
+    </ul></div>
+    <div class="card"><h3>Sintomas de comportamento</h3><ul>
+      <li>Isolamento e evitação de compromissos.</li>
+      <li>Aumento ou perda de apetite, uso maior de álcool, cigarro ou telas.</li>
+      <li>Procrastinação e queda de desempenho.</li>
+    </ul></div>
+  </div>
+
+  <h3>Ansiedade e depressão</h3>
+  <p>O estresse crônico é um dos principais fatores associados ao surgimento de ansiedade e depressão. Ambas estão entre os transtornos que mais incapacitam pessoas no mundo.<sup>[4][15]</sup> Quando o desconforto se mantém por semanas e prejudica o trabalho, os estudos ou o sono, vale buscar avaliação profissional.</p>
+
+  <h3>Sinais de burnout</h3>
+  <p>O burnout é um fenômeno ocupacional, reconhecido pela Classificação Internacional de Doenças (CID-11), associado a exaustão, distanciamento mental do trabalho e sensação de baixa eficácia.<sup>[16]</sup> Fique atento a:</p>
+  <ul>
+    <li>Desânimo constante e pensamentos de rejeição à rotina.</li>
+    <li>Cansaço que não melhora com o descanso.</li>
+    <li>Cinismo ou distanciamento em relação ao trabalho e às pessoas.</li>
+    <li>Sensação de que nada do que você faz tem resultado.</li>
+  </ul>
+
+  <div class="alert">Sinais de alarme que exigem atendimento: pensamentos de morte ou de se ferir, desesperança persistente, incapacidade de cuidar de si, uso de substâncias para aguentar o dia. Nesses casos, procure ajuda imediatamente (CVV 188, SAMU 192 ou UBS/CAPS).</div>
+</section>
+
+<!-- GUIA -->
+<section class="tab" id="guia">
+  <h2>Guia prático</h2>
+  <p>As medidas abaixo são baseadas em evidências e a maioria é gratuita ou de baixo custo. Comece com uma ou duas. Mudanças pequenas e repetidas costumam funcionar melhor do que mudanças radicais.</p>
+
+  <h3>Soluções rápidas (até 5 minutos)</h3>
+  <ol class="steps">
+    <li><strong>Respiração lenta.</strong> Inspire pelo nariz contando 4 segundos e expire pelo nariz ou boca contando 6. Repita por um minuto. A expiração longa ativa o sistema de relaxamento do corpo.<sup>[17]</sup></li>
+    <li><strong>Pausa de movimento.</strong> Levante, alongue o pescoço e os ombros, e ande um pouco. O movimento reduz a tensão e interrompe a ruminação.</li>
+    <li><strong>Nomeie a emoção.</strong> Diga para si: "Estou me sentindo tenso(a) por causa de tal situação." Nomear a emoção diminui sua intensidade.<sup>[18]</sup></li>
+    <li><strong>Olhe ao redor.</strong> Note cinco coisas que você vê e três que você ouve. Isso traz a atenção para o presente.</li>
+  </ol>
+
+  <h3>Hábitos de médio prazo (baixo custo)</h3>
+  <div class="grid">
+    <div class="card"><h3>Caminhar</h3><p>Pelo menos 150 minutos por semana de atividade moderada, como caminhar em ritmo acelerado, são recomendados pela OMS.<sup>[19]</sup> Uma caminhada de 15 minutos após o almoço já ajuda.</p></div>
+    <div class="card"><h3>Dormir com regularidade</h3><p>Acorde e durma em horários parecidos, mesmo nos fins de semana. Desligue telas 1 hora antes de dormir e evite cafeína após o meio da tarde.<sup>[11]</sup></p></div>
+    <div class="card"><h3>Descanso planejado</h3><p>Reserve um momento diário de prazer sem culpa: ler, ouvir música, cozinhar, conversar. O lazer é parte da recuperação, e não um luxo.</p></div>
+    <div class="card"><h3>Escrita expressiva</h3><p>Escrever por 15 minutos, três vezes por semana, sobre preocupações e seus sentimentos pode reduzir sintomas de estresse, segundo estudos de James Pennebaker.<sup>[20]</sup></p></div>
+    <div class="card"><h3>Meditação e atenção plena</h3><p>Programas de 8 semanas de atenção plena, como o MBSR de Jon Kabat-Zinn, reduzem sintomas de ansiedade e estresse em muitos estudos.<sup>[21][22]</sup> Aplicativos gratuitos ou grupos comunitários podem ser usados.</p></div>
+    <div class="card"><h3>Telas com intenção</h3><p>Defina horários sem celular, como as refeições. Troque parte do tempo de tela por conversa, leitura ou atividade ao ar livre.</p></div>
+  </div>
+
+  <h3>Apoio gratuito</h3>
+  <div class="card">
+    <ul>
+      <li><strong>UBS (Unidade Básica de Saúde):</strong> consultas com clínico geral, enfermeiro e, em muitos locais, psicólogos pelo NASF.</li>
+      <li><strong>CAPS (Centro de Atenção Psicossocial):</strong> atendimento de saúde mental pelo SUS, com equipe multiprofissional.</li>
+      <li><strong>CVV (188):</strong> apoio emocional gratuito, 24 horas, por telefone, chat e e-mail.</li>
+      <li><strong>Grupos comunitários e de atividade física:</strong> praças, academias públicas e associações de bairro costumam ter atividades gratuitas.</li>
+    </ul>
+  </div>
+
+  <h3>Práticas para a ansiedade</h3>
+  <p>Evitar tudo o que assusta alivia por um momento, mas mantém o medo. Uma abordagem gradual, com orientação profissional, costuma ser mais eficaz: comece por situações leves, observe as sensações do corpo sem fugir delas e perceba que elas diminuem com o tempo.<sup>[23]</sup></p>
+
+  <div class="alert">Alguns recursos que parecem aliviar, como álcool, tabaco e excesso de comida, aumentam o desgaste no médio prazo. Se você os usa para aguentar o dia, comece por pequenas trocas e procure apoio.</div>
+</section>
+
+<!-- MOTIVACIONAL -->
+<section class="tab" id="motivacional">
+  <h2>Espaço motivacional</h2>
+  <p>Cuidar da mente também é cuidar da esperança. Estes textos são convites para pausar e reencontrar o sentido do seu dia.</p>
+  <div class="card"><h3>Você não precisa de aplausos para seguir</h3><p>A motivação vinda de fora é instável. Cultivar a automotivação, com metas pequenas e significativas, sustenta a esperança por mais tempo.</p></div>
+  <div class="card"><h3>Paz como bússola</h3><p>Antes de decisões importantes, pergunte: essa escolha me traz paz? Ela não substitui o planejamento, mas é um bom critério para não agir por impulso.</p></div>
+  <div class="card"><h3>Uma casa que você habita</h3><p>Pense em você como uma casa. Cada papel (pai, mãe, parceiro, profissional, cuidador do próprio corpo) é um cômodo. Quando você visita e cuida de cada um, há menos espaço para se perder na opinião dos outros.</p></div>
+  <div class="card"><h3>Amar também é saber dizer não</h3><p>Cuidar de alguém às vezes exige frustrar um desejo imediato em nome do bem-estar a longo prazo. Relações sólidas se apoiam em respeito, e não apenas em aprovação.</p></div>
+  <div class="card"><h3>Um olhar da psicologia analítica</h3><p>Na tradição de Carl Jung, sintomas e medos podem apontar conteúdos ainda pouco compreendidos. Acolher essas experiências, em vez de expulsá-las, abre espaço para integração. Sonhos recorrentes, por exemplo, podem ser explorados em terapia.<sup>[24]</sup></p></div>
+  <div class="card"><h3>Contribuir renova o sentido</h3><p>Muitas pessoas descobrem que o sentido se renova quando ajudam os outros. Quando o propósito passa de "me proteger" para "contribuir", a esperança tende a se fortalecer.</p></div>
+  <div class="card"><h3>Recomeçar depois do golpe</h3><p>Perdas e crises acontecem. Permitir a dor, respirar, reorganizar os planos e seguir um passo de cada vez é uma forma de recuperação. Não é preciso ter o plano perfeito para continuar.</p></div>
+</section>
+
+<!-- LITERATURA -->
+<section class="tab" id="literatura">
+  <h2>Literatura</h2>
+  <p class="muted">Referências selecionadas de publicações internacionais e brasileiras. Antes de uso acadêmico formal, confira volume, páginas e edição nas bases originais. Itens marcados com (verificar) não foram confirmados integralmente.</p>
+
+  <h3>Internacionais</h3>
+  <div class="card"><ol>
+    <li>Selye, H. (1936). A syndrome produced by diverse nocuous agents. <em>Nature</em>, 138, 32.</li>
+    <li>McEwen, B. S. (1998). Protective and damaging effects of stress mediators. <em>New England Journal of Medicine</em>, 338(3), 171–179.</li>
+    <li>World Health Organization. (2022). <em>World mental health report: transforming mental health for all</em>. Geneva: WHO.</li>
+    <li>World Health Organization. (2022). COVID-19 pandemic triggers 25% increase in prevalence of anxiety and depression worldwide [news release], 2 March 2022.</li>
+    <li>World Health Organization. (2025). Over a billion people living with mental health conditions [news release], 2 September 2025.</li>
+    <li>GBD 2019 Mental Disorders Collaborators. (2022). Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990–2019. <em>The Lancet Psychiatry</em>, 9(2), 137–150.</li>
+    <li>Lazarus, R. S., & Folkman, S. (1984). <em>Stress, Appraisal, and Coping</em>. Springer.</li>
+    <li>Cohen, S., Janicki-Deverts, D., & Miller, G. E. (2007). Psychological stress and disease. <em>JAMA</em>, 298(14), 1685–1687.</li>
+    <li>McEwen, B. S., & Stellar, E. (1993). Stress and the individual: Mechanisms leading to disease. <em>Archives of Internal Medicine</em>, 153(18), 2093–2101.</li>
+    <li>Sapolsky, R. M. (2004). <em>Why Zebras Don't Get Ulcers</em> (3rd ed.). Henry Holt.</li>
+    <li>Walker, M. (2017). <em>Why We Sleep</em>. Scribner.</li>
+    <li>Nolen-Hoeksema, S. (1991). Responses to depression and their effects on the duration of depressive episodes. <em>Journal of Abnormal Psychology</em>, 100(4), 569–582.</li>
+    <li>McEwen, B. S. (2000). Allostasis and allostatic load. In <em>Psychoneuroendocrinology</em>, 23(1), 1–14. (verificar)</li>
+    <li>Cohen, S., & Herbert, T. B. (1996). Health psychology. <em>Annual Review of Psychology</em>, 47, 113–142. (verificar)</li>
+    <li>Schuch, F. B., Vancampfort, D., et al. (2018). Physical activity and incident depression: A meta-analysis of prospective cohort studies. <em>American Journal of Psychiatry</em>, 175(7), 631–648.</li>
+    <li>Pennebaker, J. W. (1997). Writing about emotional experiences as a therapeutic process. <em>Psychological Science</em>, 8(3), 162–166.</li>
+    <li>Kabat-Zinn, J. (1990). <em>Full Catastrophe Living</em>. Delacorte.</li>
+    <li>Goyal, M., et al. (2014). Meditation programs for psychological stress and well-being. <em>JAMA Internal Medicine</em>, 174(3), 357–368.</li>
+    <li>Hölzel, B. K., et al. (2011). Mindfulness practice leads to increases in regional brain gray matter density. <em>Psychiatry Research: Neuroimaging</em>, 191(1), 36–43.</li>
+    <li>Hofmann, S. G., et al. (2012). The effect of mindfulness-based therapy on anxiety and depression: A meta-analytic review. <em>Journal of Consulting and Clinical Psychology</em>, 78(2), 169–183. (verificar)</li>
+    <li>World Health Organization. (2019). <em>International Classification of Diseases, 11th Revision (ICD-11)</em>: burnout como fenômeno ocupacional.</li>
+    <li>Jung, C. G. (1963). <em>Memórias, sonhos, reflexões</em>. Nova Fronteira.</li>
+    <li>World Health Organization. (2020). <em>WHO guidelines on physical activity and sedentary behaviour</em>. Geneva: WHO.</li>
+  </ol></div>
+
+  <h3>Brasileiras</h3>
+  <div class="card"><ol>
+    <li>Lipp, M. E. N. (2000). <em>Inventário de Sintomas de Stress para Adultos de Lipp (ISSL)</em>. Casa do Psicólogo.</li>
+    <li>Lipp, M. E. N., & Guevara, A. J. H. (1994). Validação empírica do Inventário de Sintomas de Stress para Adultos de Lipp (ISSL). <em>Estudos de Psicologia</em>.(verificar)</li>
+    <li>Lipp, M. E. N. (Org.). (2002). <em>O stress do professor</em>. Papirus.</li>
+    <li>Costa, M., Accioly Júnior, H., Oliveira, J., & Maia, E. (2007). Estresse: diagnóstico dos policiais militares em uma cidade brasileira. <em>Revista Panamericana de Salud Pública</em>, 21(4), 217–222.</li>
+    <li>Goulart Junior, E., & Lipp, M. E. N. Estresse entre professoras do ensino fundamental de escolas públicas estaduais. <em>Psicologia em Estudo</em>, Universidade Estadual de Maringá.</li>
+    <li>Alves, P. C., Américo, C. F., Fernandes, A. F. C., & Braga, V. A. B. (2011). Estresse e modos de enfrentamento em mulheres com câncer de mama. <em>Revista Rene</em>, 12(2), 351–357.</li>
+    <li>Doria, M. C. S., Lipp, M. E. N., & Ferraz da Silva, D. Acupuntura na sintomatologia do stress. <em>Psicologia: Ciência e Profissão</em>.</li>
+    <li>Francisquini, et al. (2025). Associação entre tempo de tela e sintomas de estresse, ansiedade e depressão em adolescentes. <em>Revista Paulista de Pediatria</em>. (verificar)</li>
+    <li>Ministério da Saúde (Brasil). <em>Política Nacional de Atenção Psicossocial</em> e <em>Cadernos de Atenção Básica sobre saúde mental</em>. Brasília. (verificar edição)</li>
+    <li>Jung, C. G. Obras Completas, vol. 8: <em>A natureza da psique</em>. Vozes.</li>
+  </ol></div>
+  <p class="muted">Este site não substitui a leitura dos trabalhos originais. Use as referências para aprofundamento e confira-as antes de citar.</p>
+</section>
+
+<!-- ASSISTENTE -->
+<section class="tab" id="assistente">
+  <h2>Tirar dúvidas</h2>
+  <p>Escreva sua pergunta com calma. Respondo com base nos temas deste site.</p>
+  <div class="chat" id="chat" aria-live="polite">
+    <div class="msg ai">Olá, seja muito bem-vindo(a). Pode perguntar o que quiser sobre estresse, ansiedade, burnout, sono ou autocuidado. Vamos conversar no seu tempo.</div>
+  </div>
+  <div class="row">
+    <input id="q" type="text" placeholder="Digite sua dúvida..." aria-label="Sua dúvida">
+    <button class="btn" id="send">Enviar</button>
+  </div>
+  <p class="muted" style="margin-top:12px">Este assistente oferece informação geral e não substitui um profissional de saúde.</p>
+</section>
+
+</main>
+
+<footer>
+  Conteúdo informativo. Em crise, ligue 188 (CVV, 24 horas) ou procure ajuda de emergência.
+</footer>
+
+<script>
+const tabs = document.querySelectorAll('#tabs button');
+tabs.forEach(b => b.addEventListener('click', () => {
+  tabs.forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.querySelectorAll('section.tab').forEach(s => s.classList.remove('show'));
+  document.getElementById(b.dataset.tab).classList.add('show');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}));
+
+const SYSTEM = `Você é um assistente acolhedor e educado de um site sobre estresse e saúde emocional.
+Responda em português, com tom calmo, gentil e acessível. Use frases curtas e linguagem simples. Nunca interrompa nem apresse a pessoa; explique com paciência.
+Temas do site: fases do estresse (modelo de Lipp, baseado em Selye); causas do estresse crônico; sobrecarga alostática; sintomas físicos, psicológicos e de comportamento; ansiedade, depressão e burnout; práticas rápidas (respiração, pausa de movimento, nomear emoções), hábitos de médio prazo (caminhada, sono, lazer, escrita expressiva, atenção plena) e apoio gratuito (UBS, CAPS, CVV 188).
+Não faça diagnósticos nem prescreva medicamentos. Se a pessoa descrever sofrimento intenso ou pensamentos de se machucar, acolha com empatia e oriente a procurar ajuda imediata: CVV 188 (24h) ou SAMU 192.
+Não cite nomes de pessoas. Ao citar a literatura, use referências gerais.`;
+
+const chat = document.getElementById('chat');
+const input = document.getElementById('q');
+const sendBtn = document.getElementById('send');
+let sample = null;
+const history = [];
+
+function addMsg(text, who){
+  const d = document.createElement('div');
+  d.className = 'msg ' + who;
+  d.textContent = text;
+  chat.appendChild(d);
+  chat.scrollTop = chat.scrollHeight;
+  return d;
+}
+
+const FALLBACK = 'No momento o assistente não está disponível. Enquanto isso, explore as abas do site. Para apoio imediato, ligue 188 (CVV, 24 horas).';
+
+async function ask(){
+  const q = input.value.trim();
+  if(!q) return;
+  input.value = '';
+  addMsg(q, 'user');
+  history.push({role:'user', content:q});
+  sendBtn.disabled = true;
+  const reply = addMsg('Pensando com calma...', 'ai');
+  try {
+    if(sample === null && window.claude && window.claude.use){
+      sample = await window.claude.use('sample');
+    }
+    if(!sample){ reply.textContent = FALLBACK; return; }
+    const transcript = history.slice(-12).map(m => (m.role === 'user' ? 'Pessoa: ' : 'Assistente: ') + m.content).join('\n');
+    const prompt = SYSTEM + '\n\nConversa até agora:\n' + transcript + '\n\nResponda, como Assistente, à última pergunta da pessoa.';
+    const res = await sample(prompt, {
+      modelTier: 'default',
+      onText: ({text}) => { reply.textContent = text; chat.scrollTop = chat.scrollHeight; }
+    });
+    reply.textContent = res.text;
+    history.push({role:'assistant', content:res.text});
+  } catch(e){
+    reply.textContent = e && e.code === 'rate_limited'
+      ? 'Muitas perguntas em pouco tempo. Aguarde um instante e tente de novo.'
+      : FALLBACK;
+  } finally {
+    sendBtn.disabled = false;
+    input.focus();
+  }
+}
+
+sendBtn.addEventListener('click', ask);
+input.addEventListener('keydown', e => { if(e.key === 'Enter') ask(); });
+</script>
+</body>
+</html>
